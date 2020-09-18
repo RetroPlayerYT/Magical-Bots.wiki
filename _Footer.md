@@ -1,0 +1,1 @@
+`Note : You must agree with discord's bot rules to upload a bot.`
